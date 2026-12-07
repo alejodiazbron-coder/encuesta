@@ -279,7 +279,7 @@
                                         </a>
                                         {{-- Activar/cerrar --}}
                                         @if(!$encuesta->estado)
-                                            <form action="{{ route('admin.encuesta.activar',$encuesta) }}"
+                                            <form action="{{ route('admin.encuestas.activar',$encuesta) }}"
                                                 method="POST">
                                                 @csrf
                                                 @method('PATCH')

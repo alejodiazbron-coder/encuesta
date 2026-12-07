@@ -43,7 +43,7 @@ require __DIR__.'/auth.php';
 
  /*rutas para desactivar encuesta*/ 
 
-    Route::patch('encuestas/{encuesta}/desactivar',[AdminEncuestaController::class,'desactiva'])->name('encuestas.desactivar');
+    Route::patch('encuestas/{encuesta}/desactivar',[AdminEncuestaController::class,'desactivar'])->name('encuestas.desactivar');
 
     /*ruta para ver resultados de todas las encuesta*/ 
 
